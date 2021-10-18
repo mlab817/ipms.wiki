@@ -1,14 +1,17 @@
 **Code Repository**
+-
 
 The source codes are available (privately) in https://github.com/mlab817/ipms. Please email mlab817@gmail.com to request access.
 
 **Dependencies**
+-
 
 The IPMS uses PHP 8.0 and Laravel Framework 8.0+ as its core programming
 language. To know more about the dependencies of the IMS, see the composer.json file in the
 project root directory.
 
-**Directory Structure**
+**Directory Structure**.
+-
 
 The IMS follows the standard/best practice Laravel PHP file structure. Taking from the standard
 Laravel documentation, the following describes the directories used in the IPMS.

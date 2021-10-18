@@ -1,4 +1,6 @@
-**User Management**
+User Management
+-
+
 - Login
 
   The user can access their account using their email/username and password. The user may also access their account using their GMail account provided they use the same email as the one registered in the system.
@@ -19,10 +21,13 @@
 
   User roles can be changed by the admin. For simplicity, there are only two types of user: admin and user.
 
-**Office Management**
+Office Management
+-
 - CRUD Office
 
-**PAP Management**
+PAP Management
+-
 - CRUD PAP
 
-**Dashboard**
+Dashboard
+-

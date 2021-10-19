@@ -6,7 +6,7 @@ The source codes are available (privately) in https://github.com/mlab817/ipms. P
 **Dependencies**
 -
 
-The IPMS uses PHP 8.0 and Laravel Framework 8.0+ as its core programming
+The IPMS uses PHP ^7.4 and Laravel Framework 8.0+ as its core programming
 language. To know more about the dependencies of the IMS, see the composer.json file in the
 project root directory.
 

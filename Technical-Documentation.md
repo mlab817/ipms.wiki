@@ -10,6 +10,9 @@ The IPMS uses PHP 8.0 and Laravel Framework 8.0+ as its core programming
 language. To know more about the dependencies of the IMS, see the composer.json file in the
 project root directory.
 
+For the frontend, see the package.json file. The main CSS framework used is @primer/css which is 
+used by Github in its applications. The PIPS also draws UI inspiration from Github.
+
 **Directory Structure**
 -
 

@@ -1,5 +1,11 @@
 User Management
--
+- Create User
+  
+  Only admin users can create other users. Once created, users receive an email containing their credentials, i.e. username and password. User avatars are likewise auto-generated although once users login via their Gmail account, this will be overwritten. The system does not support self-registration
+
+- Update User
+
+  Only admin users can also update other user information such as name, office, and role except password.
 
 - Login
 
@@ -11,7 +17,7 @@ User Management
 
 - Change Password
 
-  The user may change their password. An email will be sent upon successful password change.
+  Only users can change their own password. For security reasons, an email will be sent upon successful password change.
 
 - Reset Password
 

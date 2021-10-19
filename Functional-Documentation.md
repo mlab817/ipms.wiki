@@ -25,7 +25,16 @@ User Management
 
 - Manage Role
 
-  User roles can be changed by the admin. For simplicity, there are only two types of user: admin and user.
+  User roles can be changed by the admin. The following makes up the roles in the system:
+
+| Role   | Description                                                                         |
+|--------|-------------------------------------------------------------------------------------|
+|admin   | Manage users                                                                        |
+|ipd     | Reviews PAPs of offices assigned to them. They can edit PAPs but not add or delete. |
+|pds     | Views proposed projects                                                             |
+|spcmad  | Views ongoing and completed projects                                                |
+|ouri    | Views PAPs tagged as TRIP                                                           |
+|encoder | CRUD own and office's PAPs                                                          |
 
 Office Management
 -

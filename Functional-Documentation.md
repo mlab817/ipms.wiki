@@ -1,4 +1,5 @@
-User Management
+**User Management**
+-
 - Create User
   
   Only admin users can create other users. Once created, users receive an email containing their credentials, i.e. username and password. User avatars are likewise auto-generated although once users login via their Gmail account, this will be overwritten. The system does not support self-registration
@@ -36,13 +37,13 @@ User Management
 |ouri    | Views PAPs tagged as TRIP                                                           |
 |encoder | CRUD own and office's PAPs                                                          |
 
-Office Management
+**Office Management**
 -
 - CRUD Office
 
-PAP Management
+**PAP Management**
 -
 - CRUD PAP
 
-Dashboard
+**Dashboard**
 -

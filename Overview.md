@@ -1,1 +1,1 @@
-Welcome to the ipms wiki!
+The Public Investment Program System (or simply PIPS) serve as the internal PIP Online ([PIPOL](http://pipol.neda.gov.ph/)) System of the Department of Agriculture. It aims to facilitate submission, review and storage of priority programs and projects for submission to the [Public Investment Program (PIP)](https://neda.gov.ph/public-investment-programs/) and [Three-Year Rolling Infrastructure Program (TRIP)](https://neda.gov.ph/policy-guidelines-and-procedures-for-the-formulation-of-the-three-3-year-rolling-infrastructure-program-trip/).

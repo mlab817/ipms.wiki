@@ -48,6 +48,8 @@ To deploy the application:
       - GOOGLE_CLIENT_ID=
       - GOOGLE_CLIENT_SECRET=
       - GOOGLE_REDIRECT_URI=
+      
+      Don't forget to set `ALLOW_GOOGLE_LOGIN=true` to activate this feature.
 
 4. Once you have configured the `.env file`. Load the database.
 

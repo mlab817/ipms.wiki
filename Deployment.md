@@ -1,3 +1,5 @@
+# Deployment Flow
+
 To deploy the application:
 
 1. Clone the application to the hosting/server.
@@ -61,6 +63,21 @@ To deploy the application:
 4. Once you have configured the `.env file`. Load the database.
 
    `php artisan db:load`
+
+5. Finally, run the following to cache everything and make the app load faster.
+
+    `php artisan optimize`
+
+# Generating css/js
+
+The css and js are best generated from local computer. To do this:
+
+1. Run `npm i` or `yarn`.
+
+2. Run `npm run production` or `yarn production`.
+
+This will generate the `css/app.css` and `js/app.js` files which will be served in the application.
+
 
 
 

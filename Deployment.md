@@ -52,10 +52,11 @@ To deploy the application:
       Don't forget to set `ALLOW_GOOGLE_LOGIN=true` to activate this feature.
 
    10. Other important configurations include:
+
       - IPMS_EMAIL=ipd@da.gov.ph
       - IPMS_CONTACT_INFO="02-8920-9116"
-    
-    11. The config `ALLOW_MULTIPLE_LOGIN` will allow users to login to multiple devices. Otherwise, users will be logged out if they login to another device.
+
+   11. The config `ALLOW_MULTIPLE_LOGIN` will allow users to login to multiple devices. Otherwise, users will be logged out if they login to another device.
 
 4. Once you have configured the `.env file`. Load the database.
 

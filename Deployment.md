@@ -10,3 +10,50 @@ To deploy the application:
 
 3. Copy `.env.example` and rename to `.env`. This will store your app configuration data.
 
+   1. Generate the application encryption key.
+      
+      `php artisan key:generate`
+
+   2. Set the application name `APP_NAME` to `PIPS`
+
+   3. Set the `APP_ENV` into `production`
+   
+   4. Set the application debug `APP_DEBUG` to `false`
+
+   5. Set the `APP_URL` to your app's base url
+
+   6. Configure the `DB_CONNECTION`. Available values are `sqlite`, `mysql`, `pgsql`, and `sqlsrv` Default is mysql and input the configuration:
+
+      - DB_HOST=
+      - DB_PORT=
+      - DB_DATABASE=
+      - DB_USERNAME=
+      - DB_PASSWORD=
+
+   7. (optional) If you can run asynchronous commands (i.e. scheduler), you may set to `QUEUE_CONNECTION` to `queue`. Otherwise, you may use the default `sync`. Note that this may cause longer wait times esp. for functions that require sending emails to users.
+
+   8. **Important**: Set the mail configuration based on the server values: 
+
+      - MAIL_MAILER=smtp
+      - MAIL_HOST=mailhog
+      - MAIL_PORT=1025
+      - MAIL_USERNAME=null
+      - MAIL_PASSWORD=null
+      - MAIL_ENCRYPTION=null
+      - MAIL_FROM_ADDRESS=null
+      - MAIL_FROM_NAME="${APP_NAME}"
+
+   9. Configure GMail credentials for GMail login which you can obtain from [Google Developer Console](https://console.cloud.google.com/apis/credentials):
+
+      - GOOGLE_CLIENT_ID=
+      - GOOGLE_CLIENT_SECRET=
+      - GOOGLE_REDIRECT_URI=
+
+4. Once you have configured the `.env file`. Load the database.
+
+   `php artisan db:load`
+
+
+
+
+
